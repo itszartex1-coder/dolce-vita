@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Página no encontrada · Dolce Vita{% endblock %}
+{% block content %}
+<section class="section error-page">
+  <div class="container" style="text-align:center">
+    <span class="eyebrow">Error 404</span>
+    <h1 class="h-script" style="font-size:3.5rem">Esta página se fue a la playa</h1>
+    <p style="color:var(--stone);margin:1rem 0 2rem">No encontramos lo que buscabas.</p>
+    <a href="{{ url_for('index') }}" class="btn btn-dark">Volver al inicio</a>
+  </div>
+</section>
+{% endblock %}

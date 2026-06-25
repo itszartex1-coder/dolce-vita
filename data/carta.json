@@ -1,0 +1,89 @@
+[
+  {
+    "categoria": "Para picar",
+    "platos": [
+      { "nombre": "Pan tostado con tomate", "desc": "Ración o por persona.", "precio": "3,00 / 5,00" },
+      { "nombre": "Pincho de tortilla de patata", "desc": "Con pan tostado y alioli.", "precio": "" },
+      { "nombre": "Anchoas de Santoña", "desc": "Sobre lecho de queso fresco y carpaccio de tomate.", "precio": "11,00" },
+      { "nombre": "Boquerones en vinagre", "desc": "Montados en papas.", "precio": "9,00" },
+      { "nombre": "Nachos cheddar y bacon", "desc": "Gratinados y crujientes.", "precio": "15,00" },
+      { "nombre": "Huevos rotos con jamón y patatas", "desc": "El clásico de la casa.", "precio": "15,00" }
+    ]
+  },
+  {
+    "categoria": "Para dipear",
+    "platos": [
+      { "nombre": "Patatas extra crispy", "desc": "Salsa Deluxe, Brava y Baconnaise.", "precio": "12,00" },
+      { "nombre": "Meteoritos de pollo", "desc": "Salsa miel y mostaza, césar y barbacoa.", "precio": "15,00" },
+      { "nombre": "Tempura de verduras", "desc": "Salsa yogur, salsa cabrales y mango curry.", "precio": "15,00" }
+    ]
+  },
+  {
+    "categoria": "Combos",
+    "platos": [
+      { "nombre": "Croquetas de l'abuela", "desc": "Pollo, jamón ibérico y cocido. Ración (18) o ½ ración (9).", "precio": "16,00 / 10,00" },
+      { "nombre": "Combo Dolce Vita", "desc": "Aros de cebolla, palitos de mozzarella y nuggets de pollo. Ración o ½.", "precio": "14,00 / 8,00" }
+    ]
+  },
+  {
+    "categoria": "Ensaladas",
+    "platos": [
+      { "nombre": "Mediterránea", "desc": "Brotes variados, cherry, cebolla, aceitunas, bonito del norte y anchoas.", "precio": "12,50" },
+      { "nombre": "César", "desc": "Brotes, pollo empanado, picatostes, parmesano y salsa César. Opción vegetariana con NoPollo.", "precio": "12,50" }
+    ]
+  },
+  {
+    "categoria": "Hamburguesas",
+    "platos": [
+      { "nombre": "La Gourmet", "desc": "Vacuno, parmesano, escalope de foie micuit y salsa Pedro Ximénez.", "precio": "16,00" },
+      { "nombre": "La Dolce Vita", "desc": "Vacuno, frutos secos, medallón de camembert empanado y mermelada de tomate.", "precio": "14,00" },
+      { "nombre": "La Bacon Crispy", "desc": "Vacuno, queso, bacon, salsa baconnaise y cebolla crujiente.", "precio": "14,00" },
+      { "nombre": "La NoPollo o NoTernera", "desc": "Versión vegana con hamburguesa The Vegetarian Butcher.", "precio": "14,00" },
+      { "nombre": "La Supreme Cheese", "desc": "Vacuno, cheddar, Grana Padano y salsa cabrales.", "precio": "14,00" },
+      { "nombre": "La Solo Queso", "desc": "Vacuno y doble de queso cheddar.", "precio": "10,00" }
+    ]
+  },
+  {
+    "categoria": "Sándwiches",
+    "platos": [
+      { "nombre": "Sándwich Dolce Vita", "desc": "York, queso, bechamel, champiñones y cebolla frita, gratinado al horno.", "precio": "14,00" },
+      { "nombre": "Sándwich Hawái", "desc": "Lechuga, tomate, cebolla, pollo asado, piña, bacon y salsa mango curry.", "precio": "14,00" }
+    ]
+  },
+  {
+    "categoria": "Sobre pan de payés",
+    "platos": [
+      { "nombre": "Sobrasada", "desc": "Sobrasada, queso curado, chorizo de Pamplona y cebolla confitada.", "precio": "8,00" },
+      { "nombre": "Bacon y queso", "desc": "Bacon, emmental, salsa baconnaise ahumada y cebolla frita.", "precio": "8,00" },
+      { "nombre": "Anchoas", "desc": "Pan frotado con ajo, tomate, queso fresco y orégano.", "precio": "10,00" },
+      { "nombre": "Serrana", "desc": "Tomatito, jamón serrano, queso curado y orégano.", "precio": "10,00" },
+      { "nombre": "Serrano Brie", "desc": "Jamón serrano, brie, mermelada de tomate y cebolla frita.", "precio": "12,00" },
+      { "nombre": "Solomillo", "desc": "Solomillo de cerdo con Grana Padano y salsa 5 pimientas.", "precio": "12,00" },
+      { "nombre": "Dolce Vita", "desc": "Paté de campaña, emmental, bacon, salsa baconnaise, cebolla frita y huevo frito.", "precio": "14,00" }
+    ]
+  },
+  {
+    "categoria": "Sugerencias de la casa",
+    "platos": [
+      { "nombre": "Vieira gratinada", "desc": "Gratinada al horno con arroz salvaje.", "precio": "12,00" },
+      { "nombre": "Canelón XXL de pato y foie", "desc": "Al Oporto, con bechamel gratinada al horno.", "precio": "15,00" },
+      { "nombre": "Confit de pato", "desc": "Con salsa Pedro Ximénez, patatas fritas y pimientos asados.", "precio": "18,00" },
+      { "nombre": "Bacalao al pil-pil", "desc": "Con arroz salvaje y pimientos asados.", "precio": "22,00" }
+    ]
+  },
+  {
+    "categoria": "Menú infantil",
+    "platos": [
+      { "nombre": "Menú infantil", "desc": "Bebida + plato a elegir (hamburguesa, nuggets o pizza bambino) + postre.", "precio": "12,50" }
+    ]
+  },
+  {
+    "categoria": "Postres",
+    "platos": [
+      { "nombre": "Natilla con galleta María y canela", "desc": "Casera.", "precio": "4,50" },
+      { "nombre": "Pijama", "desc": "Flan de huevo, helado, piña y melocotón en almíbar, nata montada.", "precio": "6,50" },
+      { "nombre": "Tarta de la casa", "desc": "Consultar al servicio de mesa.", "precio": "6,50" },
+      { "nombre": "Helados", "desc": "Carta de helados disponible.", "precio": "" }
+    ]
+  }
+]

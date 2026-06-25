@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block title %}Chiringuito Dolce Vita · Torre de la Sal{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('{{ url_for('static', filename='images/hero-burger.jpg') }}')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <img src="{{ url_for('static', filename='images/logo-claro.png') }}" alt="Dolce Vita" class="hero-logo reveal" />
+    <p class="hero-kicker reveal" style="--d:.1s">Torre de la Sal · Castellón</p>
+    <h1 class="hero-title reveal" style="--d:.2s">Cocina mediterránea<br><em>a pie de playa</em></h1>
+    <p class="hero-sub reveal" style="--d:.35s">Tapas para compartir, hamburguesas gourmet y sugerencias de la casa, frente al mar.</p>
+    <div class="hero-actions reveal" style="--d:.5s">
+      <a href="{{ url_for('carta') }}" class="btn btn-light">Ver la carta</a>
+      <a href="tel:{{ negocio.telefono }}" class="btn btn-ghost">Reservar mesa</a>
+    </div>
+  </div>
+  <a href="#historia" class="hero-scroll" aria-label="Bajar"><span></span></a>
+</section>
+
+<!-- HISTORIA -->
+<section class="section" id="historia">
+  <div class="container split">
+    <div class="split-text reveal-left">
+      <span class="eyebrow">Nuestra casa</span>
+      <h2 class="h-script">Bienvenidos a Dolce Vita</h2>
+      <p>En primera línea de la playa de Torre de la Sal, nuestro chiringuito es un rincón tranquilo donde el Mediterráneo pone el fondo y la cocina, el cariño. Un sitio familiar para sentarse sin prisa, con los pies casi en la arena.</p>
+      <p>Trabajamos producto de cercanía y recetas de siempre con un toque actual: las croquetas de l'abuela, el pan de payés, nuestras hamburguesas y las sugerencias de la casa que cambian con la temporada.</p>
+      <div class="rating-inline">
+        <span class="stars">★★★★★</span>
+        <span><strong>{{ negocio.rating }}</strong> sobre 5 · {{ negocio.resenas }} reseñas</span>
+      </div>
+    </div>
+    <div class="split-media reveal-right">
+      <img src="{{ url_for('static', filename='images/pan-payes.jpg') }}" alt="Tosta sobre pan de payés" />
+      <div class="media-badge">Desde Torre de la Sal</div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTACADOS -->
+<section class="section section-marble">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">De nuestra carta</span>
+      <h2 class="h-script">Lo más pedido</h2>
+    </div>
+    <div class="dish-grid">
+      <article class="dish reveal" style="--d:0s">
+        <div class="dish-photo"><img src="{{ url_for('static', filename='images/combos.jpg') }}" alt="Croquetas de l'abuela"></div>
+        <div class="dish-body">
+          <div class="dish-row"><h3>Croquetas de l'abuela</h3><span class="price">16,00</span></div>
+          <p>Pollo, jamón ibérico y cocido. Ración de 18 o media de 9.</p>
+        </div>
+      </article>
+      <article class="dish reveal" style="--d:.12s">
+        <div class="dish-photo"><img src="{{ url_for('static', filename='images/hero-burger.jpg') }}" alt="La Dolce Vita"></div>
+        <div class="dish-body">
+          <div class="dish-row"><h3>La Dolce Vita</h3><span class="price">14,00</span></div>
+          <p>Vacuno, camembert empanado, frutos secos y mermelada de tomate.</p>
+        </div>
+      </article>
+      <article class="dish reveal" style="--d:.24s">
+        <div class="dish-photo"><img src="{{ url_for('static', filename='images/postre.jpg') }}" alt="Pijama"></div>
+        <div class="dish-body">
+          <div class="dish-row"><h3>Pijama de la casa</h3><span class="price">6,50</span></div>
+          <p>Flan, helado, piña y melocotón en almíbar con nata montada.</p>
+        </div>
+      </article>
+    </div>
+    <div class="section-cta reveal">
+      <a href="{{ url_for('carta') }}" class="btn btn-dark">Ver la carta completa</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTADORES -->
+<section class="section section-sea">
+  <div class="container stats">
+    <div class="stat reveal"><span class="stat-n" data-count="44" data-decimal="1">0</span><span class="stat-l">Valoración media</span></div>
+    <div class="stat reveal" style="--d:.1s"><span class="stat-n" data-count="426">0</span><span class="stat-l">Reseñas de clientes</span></div>
+    <div class="stat reveal" style="--d:.2s"><span class="stat-n" data-count="40">0</span><span class="stat-l">Platos en carta</span></div>
+    <div class="stat reveal" style="--d:.3s"><span class="stat-n prefix">1ª</span><span class="stat-l">Línea de playa</span></div>
+  </div>
+</section>
+
+<!-- RESEÑAS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Lo que dicen</span>
+      <h2 class="h-script">Reseñas de nuestros clientes</h2>
+    </div>
+    <div class="reviews">
+      <figure class="review reveal" style="--d:0s">
+        <div class="stars">★★★★★</div>
+        <blockquote>Trato cercano y comida estupenda. El sitio ideal para comer con los pies en la playa. Repetiremos seguro.</blockquote>
+        <figcaption>— María G.</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.12s">
+        <div class="stars">★★★★★</div>
+        <blockquote>Ambiente tranquilo, buen servicio y precios justos. Las croquetas y las hamburguesas, espectaculares.</blockquote>
+        <figcaption>— Jose A.</figcaption>
+      </figure>
+      <figure class="review reveal" style="--d:.24s">
+        <div class="stars">★★★★★</div>
+        <blockquote>Un chiringuito con encanto en Torre de la Sal. Decoración bonita y todo riquísimo. Muy recomendable.</blockquote>
+        <figcaption>— Laura M.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-final">
+  <div class="container cta-inner reveal">
+    <h2 class="h-script">¿Nos vemos en la playa?</h2>
+    <p>Reserva tu mesa y ven a disfrutar del Mediterráneo. Viernes a domingo, de 12:00 a 21:00.</p>
+    <a href="tel:{{ negocio.telefono }}" class="btn btn-light btn-lg">Llamar al {{ negocio.telefono_pretty }}</a>
+  </div>
+</section>
+
+{% endblock %}

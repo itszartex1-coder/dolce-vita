@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Carta · Chiringuito Dolce Vita{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('{{ url_for('static', filename='images/marmol.jpg') }}')"></div>
+  <div class="container">
+    <span class="eyebrow">Carta 2026</span>
+    <h1 class="h-script">Nuestra carta</h1>
+    <p>Cocina mediterránea para compartir, frente al mar de Torre de la Sal.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="carta-filtros reveal" id="filtros">
+      <button class="filtro active" data-cat="all">Todo</button>
+      {% for sec in secciones %}
+      <button class="filtro" data-cat="{{ sec.categoria }}">{{ sec.categoria }}</button>
+      {% endfor %}
+    </div>
+
+    <div id="carta-cont">
+      {% for sec in secciones %}
+      <div class="carta-seccion" data-cat="{{ sec.categoria }}">
+        <h2 class="carta-cat reveal">{{ sec.categoria }}</h2>
+        <div class="carta-lista">
+          {% for p in sec.platos %}
+          <div class="carta-item reveal" style="--d:{{ (loop.index0 % 6) * 0.05 }}s">
+            <div class="carta-item-head">
+              <span class="carta-nombre">{{ p.nombre }}</span>
+              <span class="carta-dots"></span>
+              {% if p.precio %}<span class="carta-precio">{{ p.precio }} €</span>{% endif %}
+            </div>
+            {% if p.desc %}<p class="carta-desc">{{ p.desc }}</p>{% endif %}
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <p class="carta-aviso reveal">
+      ¿Alergias o intolerancias? Avísanos y cuidamos de ti. Precios en euros, IVA incluido.
+    </p>
+
+  </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+  var filtros = document.querySelectorAll('.filtro');
+  var secciones = document.querySelectorAll('.carta-seccion');
+  filtros.forEach(function (b) {
+    b.addEventListener('click', function () {
+      filtros.forEach(function (x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      var cat = b.dataset.cat;
+      secciones.forEach(function (s) {
+        s.style.display = (cat === 'all' || s.dataset.cat === cat) ? '' : 'none';
+      });
+      window.scrollTo({ top: document.getElementById('filtros').offsetTop - 90, behavior: 'smooth' });
+    });
+  });
+})();
+</script>
+{% endblock %}

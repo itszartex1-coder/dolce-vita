@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Contacto y reservas · Dolce Vita{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('{{ url_for('static', filename='images/marmol.jpg') }}')"></div>
+  <div class="container">
+    <span class="eyebrow">Contacto</span>
+    <h1 class="h-script">Reserva tu mesa</h1>
+    <p>Te esperamos en primera línea de la playa de Torre de la Sal.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contacto-grid">
+
+    <div class="contacto-info reveal-left">
+      <div class="info-row">
+        <span class="info-ic">📍</span>
+        <div><h4>Dirección</h4><p>{{ negocio.direccion }}</p>
+        <a href="{{ negocio.maps }}" target="_blank" rel="noopener" class="link-sea">Abrir en Google Maps →</a></div>
+      </div>
+      <div class="info-row">
+        <span class="info-ic">🕐</span>
+        <div><h4>Horario</h4><p>{{ negocio.horario }}</p></div>
+      </div>
+      <div class="info-row">
+        <span class="info-ic">📞</span>
+        <div><h4>Reservas</h4><p><a href="tel:{{ negocio.telefono }}" class="link-sea">{{ negocio.telefono_pretty }}</a></p></div>
+      </div>
+      <div class="info-row">
+        <span class="info-ic">★</span>
+        <div><h4>Valoración</h4><p>{{ negocio.rating }} sobre 5 · {{ negocio.resenas }} reseñas en Google</p></div>
+      </div>
+      <a href="tel:{{ negocio.telefono }}" class="btn btn-dark btn-full">Llamar ahora</a>
+    </div>
+
+    <div class="contacto-form reveal-right">
+      <h3 class="h-script">Solicita tu reserva</h3>
+      <form onsubmit="event.preventDefault(); this.querySelector('.form-ok').classList.add('show');">
+        <div class="frow">
+          <label>Nombre<input type="text" placeholder="Tu nombre" required></label>
+          <label>Teléfono<input type="tel" placeholder="600 000 000" required></label>
+        </div>
+        <div class="frow">
+          <label>Fecha<input type="date" required></label>
+          <label>Comensales
+            <select required><option>2 personas</option><option>4 personas</option><option>6 personas</option><option>8 o más</option></select>
+          </label>
+        </div>
+        <label>Comentario<textarea rows="3" placeholder="Mesa cerca del mar, celebración…"></textarea></label>
+        <button type="submit" class="btn btn-sea btn-full">Enviar solicitud</button>
+        <p class="form-ok">✓ ¡Gracias! Te confirmamos por teléfono lo antes posible.</p>
+        <p class="form-note">Demostración — el formulario no envía datos reales.</p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<section class="mapa-wrap">
+  <iframe
+    src="https://www.google.com/maps?q=Chiringuito+Dolce+Vita+Torre+de+la+Sal+Cabanes&output=embed"
+    width="100%" height="380" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    title="Mapa Dolce Vita Torre de la Sal"></iframe>
+</section>
+
+{% endblock %}
